@@ -1,11 +1,11 @@
-# Where E-Commerce Loses Money: SQL Analysis
-**PostgreSQL | Business Analytics | E-Commerce Operations**
+# OLIST Analysis
+**SQL | PostgreSQL | Business Analytics | E-Commerce Operations**
 
 ---
 
 ## Overview
 
-Most e-commerce dashboards are built to show what a platform earns. This project is built to show what it loses.
+Most e-commerce reports are built to show what a platform earns. This project is built to show what it loses.
 
 Using 100,000+ real orders from Olist, a Brazilian e-commerce marketplace, this analysis digs into the operational gaps that quietly drain revenue: cancellations, late deliveries, underperforming sellers, and customers who never come back.
 
@@ -133,17 +133,14 @@ These two states drive a disproportionate share of total revenue. Any growth inv
 
 ## How to Run
 
-1. Download the dataset from kaggle.com/datasets/olistbr/brazilian-ecommerce
-2. Open pgAdmin and create a new database called olist_ecommerce
-3. Open the SQL file and run Section 00 first to create all 9 tables
-4. Load each CSV using the COPY commands in Section 00B or the pgAdmin Import GUI
-5. Run Section 00C to verify row counts match expected values
-6. Run Sections 0 through 8 section by section
+1.Download the dataset from kaggle.com/datasets/olistbr/brazilian-ecommerce
+2.Open pgAdmin and create a new database called olist_ecommerce
+3.Open the SQL file and run Section 00 first to create all 9 tables
+4.Load each CSV using the COPY commands in Section 00B or the pgAdmin Import GUI
+5.Run Section 00C to verify row counts match expected values
+6.Run Sections 0 through 8 section by section
 
-The file is written for PostgreSQL. If running in SQLite, replace TO_CHAR with STRFTIME and EXTRACT(EPOCH FROM interval)/86400 with JULIANDAY subtraction.
+The file is written for PostgreSQL. It has also been tested in SQLite with minor syntax adjustments: replace TO_CHAR with STRFTIME and EXTRACT(EPOCH FROM interval)/86400 with JULIANDAY subtraction. Comments in the SQL file mark each of these conversion points.
 
 ---
 
-## About
-
-Part of a data analytics portfolio covering SQL, Python, R, Tableau, and Power BI across Healthcare, Fintech, E-commerce, Real Estate, Insurance, and Entertainment domains.
